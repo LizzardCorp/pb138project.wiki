@@ -6,6 +6,7 @@
 * Bc. Peter Balčirák, učo 422570
 * Dominik František Bučík, učo 445348
 * Pavel Vyskočil, učo 445753
+* Andrej Dravecký, učo 445432
 ## Project assignment
 Students will design and create a web app on the Java EE platform for revenue and expense records of a small business owner. Data will be stored in a suitable form into a native XML database. For this purpose, students will design the XML data structure and describe it in the XML Schema format. The resulting app will be distributed in a zip archive that will contain an application deployed to JSPs / Sesrvlet Jetty.
 ### The system should be able to:
