@@ -1,8 +1,9 @@
 # Costs and incomes accounting
 
-## Supervisor
+## Developers
+* doc. RNDr. Tomáš Pitner, Ph.D., učo 94
 * Mgr. Luděk Bártek, Ph.D., učo 2154
-## Contributors
+* RNDr. Adam Rambousek, Ph.D., učo 60380
 * Bc. Peter Balčirák, učo 422570
 * Dominik František Bučík, učo 445348
 * Pavel Vyskočil, učo 445753
