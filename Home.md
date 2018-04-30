@@ -1,13 +1,13 @@
 # Costs and incomes accounting
 
 ## Developers
-* doc. RNDr. Tomáš Pitner, Ph.D., učo 94
-* Mgr. Luděk Bártek, Ph.D., učo 2154
-* RNDr. Adam Rambousek, Ph.D., učo 60380
-* Bc. Peter Balčirák, učo 422570
-* Dominik František Bučík, učo 445348
-* Pavel Vyskočil, učo 445753
-* Andrej Dravecký, učo 445432
+* doc. RNDr. Tomáš Pitner, Ph.D., učo 94, https://github.com/tpitner
+* Mgr. Luděk Bártek, Ph.D., učo 2154, https://github.com/ludekbartek
+* RNDr. Adam Rambousek, Ph.D., učo 60380, https://github.com/rambousek
+* Bc. Peter Balčirák, učo 422570, https://github.com/balcirakpeter
+* Dominik František Bučík, učo 445348, https://github.com/dBucik
+* Pavel Vyskočil, učo 445753, https://github.com/pajavyskocil
+* Andrej Dravecký, učo 445432, https://github.com/P1R0H
 ## Project assignment
 Students will design and create a web app on the Java EE platform for revenue and expense records of a small business owner. Data will be stored in a suitable form into a native XML database. For this purpose, students will design the XML data structure and describe it in the XML Schema format. The resulting app will be distributed in a zip archive that will contain an application deployed to JSPs / Sesrvlet Jetty.
 ### The system should be able to:
