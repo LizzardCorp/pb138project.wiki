@@ -7,4 +7,5 @@ This software is a small utility for dealing with accounting. User can record in
 * **Andrej Dravecký** - data layer
 * **Peter Balčirák** - 
 
-## Application design
+## Use cases
+![Use case diagram](https://drive.google.com/open?id=1DMbfsma61m3wuWVYQgwNYwxIfyGVm1Z9)
