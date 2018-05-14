@@ -4,8 +4,8 @@ This software is a small utility for dealing with accounting. User can record in
 ## Development Roles
 * **Pavel Vyskočil** - data layer
 * **Dominik František Bučík** - web UI
-* **Andrej Dravecký** - data layer
-* **Peter Balčirák** - 
+* **Andrej Dravecký** - data layer, generating PDF
+* **Peter Balčirák** - service layer
 
 ## Components
 * Backend supported by eXistdb
